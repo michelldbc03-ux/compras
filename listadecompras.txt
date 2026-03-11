@@ -6,4 +6,4 @@ Lista de compras para una cena
 -vasos
 -cubiertos
 
-Se hara en un restaurante
+Se hara en un restaurante a las 13:00
