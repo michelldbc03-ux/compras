@@ -4,3 +4,6 @@ Lista de compras para una cena
 -botana
 -queso
 -vasos
+-cubiertos
+
+Se hara en un restaurante
